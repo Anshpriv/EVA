@@ -1,0 +1,452 @@
+2025-10-14 21:05:07,322 - CommandProcessor - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\command_model.pkl
+2025-10-14 21:05:26,611 - CommandProcessor - INFO - Raw: 'Thank you.' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:05:26,611 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:05:35,680 - CommandProcessor - INFO - Raw: 'You' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:05:35,680 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:05:44,783 - CommandProcessor - INFO - Raw: 'You' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:05:44,783 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:05:53,882 - CommandProcessor - INFO - Raw: 'You' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:05:53,882 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:06:02,999 - CommandProcessor - INFO - Raw: 'You' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:06:02,999 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:06:12,071 - CommandProcessor - INFO - Raw: 'You' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:06:12,072 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:06:21,154 - CommandProcessor - INFO - Raw: 'You' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:06:21,154 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:06:30,242 - CommandProcessor - INFO - Raw: 'You' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:06:30,242 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:06:39,776 - CommandProcessor - INFO - Raw: '...  ...  ...  ...  ...  ...  ...  ...' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:06:39,776 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:06:49,934 - CommandProcessor - INFO - Raw: 'Place of iron, what is that?' -> Processed: 'TYPE_TEXT:this is a test' (confidence: 8.78%)
+2025-10-14 21:06:49,935 - CommandProcessor - WARNING - Low confidence (8.78%), using fallback
+2025-10-14 21:11:55,867 - CommandProcessor - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\command_model.pkl
+2025-10-14 21:15:41,634 - CommandProcessor - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\command_model.pkl
+2025-10-14 21:19:56,114 - CommandProcessor - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\command_model.pkl
+2025-10-14 21:20:41,338 - CommandProcessor - INFO - Raw: 'Open what's up.' -> Processed: 'OPEN_APP:chrome' (confidence: 12.84%)
+2025-10-14 21:20:41,338 - CommandProcessor - WARNING - Low confidence (12.84%), using fallback
+2025-10-14 21:21:49,314 - CommandProcessor - INFO - Raw: 'Open YouTube on Google Chrome.' -> Processed: 'OPEN_APP:chrome' (confidence: 59.69%)
+2025-10-14 21:22:39,211 - CommandProcessor - INFO - Raw: 'Thank you very much.' -> Processed: 'CLOSE_APP:current' (confidence: 7.14%)
+2025-10-14 21:22:39,211 - CommandProcessor - WARNING - Low confidence (7.14%), using fallback
+2025-10-14 21:23:07,015 - CommandProcessor - INFO - Raw: 'Open YouTube.' -> Processed: 'OPEN_APP:chrome' (confidence: 23.26%)
+2025-10-14 21:23:07,015 - CommandProcessor - WARNING - Low confidence (23.26%), using fallback
+2025-10-15 10:48:00,015 - CommandProcessor - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\command_model.pkl
+2025-10-15 10:48:34,635 - CommandProcessor - INFO - Raw: 'Open YouTube.' -> Processed: 'OPEN_APP:chrome' (confidence: 23.26%)
+2025-10-15 10:48:34,635 - CommandProcessor - WARNING - Low confidence (23.26%), using fallback
+2025-10-15 12:29:28,227 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "APP_LAUNCH",
+    "confidence": 0.7476753536144436,
+    "subcategory": null,
+    "requires_screen_analysis": false,
+    "raw_command": "Open YouTube."
+  },
+  "entities": {
+    "app_name": "youtube.",
+    "action": "launch"
+  },
+  "raw_command": "Open YouTube."
+}
+2025-10-15 12:29:39,312 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "You"
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "You"
+}
+2025-10-15 12:29:59,242 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "APP_LAUNCH",
+    "confidence": 0.5129013340349892,
+    "subcategory": null,
+    "requires_screen_analysis": false,
+    "raw_command": "Open Google Chrome."
+  },
+  "entities": {
+    "app_name": "google chrome.",
+    "action": "launch"
+  },
+  "raw_command": "Open Google Chrome."
+}
+2025-10-15 12:30:10,815 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.6459743625903173,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Now type YouTube."
+  },
+  "entities": {
+    "action": "type",
+    "target": null,
+    "content": null,
+    "app_context": "youtube"
+  },
+  "raw_command": "Now type YouTube."
+}
+2025-10-15 12:30:30,059 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Now click on"
+  },
+  "entities": {
+    "action": "click",
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Now click on"
+}
+2025-10-15 12:30:58,845 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Sir, Mr. Beast."
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Sir, Mr. Beast."
+}
+2025-10-15 12:31:15,786 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Sir, Mr. Beast."
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Sir, Mr. Beast."
+}
+2025-10-15 12:31:34,672 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.5449021720803492,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Let's Google Chrome."
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Let's Google Chrome."
+}
+2025-10-15 12:31:48,899 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "You"
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "You"
+}
+2025-10-15 12:32:26,321 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "APP_LAUNCH",
+    "confidence": 0.5858817773626194,
+    "subcategory": null,
+    "requires_screen_analysis": false,
+    "raw_command": "Open.  What's up?  Open.  What's up?"
+  },
+  "entities": {
+    "app_name": ".  what's up?  .  what's up?",
+    "action": "launch"
+  },
+  "raw_command": "Open.  What's up?  Open.  What's up?"
+}
+2025-10-15 12:32:40,883 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "APP_LAUNCH",
+    "confidence": 0.5858817773626194,
+    "subcategory": null,
+    "requires_screen_analysis": false,
+    "raw_command": "Open what's up."
+  },
+  "entities": {
+    "app_name": "what's up.",
+    "action": "launch"
+  },
+  "raw_command": "Open what's up."
+}
+2025-10-15 12:33:06,571 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "You"
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "You"
+}
+2025-10-15 12:33:20,853 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "APP_LAUNCH",
+    "confidence": 0.5858817773626194,
+    "subcategory": null,
+    "requires_screen_analysis": false,
+    "raw_command": "Open the chat of your..."
+  },
+  "entities": {
+    "app_name": "the chat of your...",
+    "action": "launch"
+  },
+  "raw_command": "Open the chat of your..."
+}
+2025-10-15 12:33:32,844 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Close, what's up?"
+  },
+  "entities": {
+    "action": "close",
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Close, what's up?"
+}
+2025-10-15 12:34:21,642 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Set my brightness to 10%"
+  },
+  "entities": {
+    "action": null,
+    "target": "10%",
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Set my brightness to 10%"
+}
+2025-10-15 12:34:58,546 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "So it's my volume could be 20%"
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "So it's my volume could be 20%"
+}
+2025-10-15 12:35:33,542 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "SYSTEM",
+    "confidence": 1.0,
+    "subcategory": "power",
+    "requires_screen_analysis": false,
+    "raw_command": "Put my laptop to sleep."
+  },
+  "entities": {
+    "subcategory": "power",
+    "action": "sleep",
+    "value": null
+  },
+  "raw_command": "Put my laptop to sleep."
+}
+2025-10-15 15:38:18,133 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "You"
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "You"
+}
+2025-10-15 16:15:40,208 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Jarvis?"
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Jarvis?"
+}
+2025-10-15 16:17:07,473 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "APP_LAUNCH",
+    "confidence": 0.6051511402461126,
+    "subcategory": null,
+    "requires_screen_analysis": false,
+    "raw_command": "open spotify and place a fire"
+  },
+  "entities": {
+    "app_name": "spotify and place a fire",
+    "action": "launch"
+  },
+  "raw_command": "open spotify and place a fire"
+}
+2025-10-15 16:17:32,748 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.6703117345743107,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "This is a fire on Spotify."
+  },
+  "entities": {
+    "action": null,
+    "target": "spotify.",
+    "content": null,
+    "app_context": "spotify"
+  },
+  "raw_command": "This is a fire on Spotify."
+}
+2025-10-15 16:18:21,054 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "set my volume to 30%"
+  },
+  "entities": {
+    "action": null,
+    "target": "30%",
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "set my volume to 30%"
+}
+2025-10-15 16:19:28,162 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "I'm blue, too."
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "I'm blue, too."
+}
+2025-10-15 16:19:56,354 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "SYSTEM",
+    "confidence": 1.0,
+    "subcategory": "power",
+    "requires_screen_analysis": false,
+    "raw_command": "My laptop on sleep."
+  },
+  "entities": {
+    "subcategory": "power",
+    "action": "enable",
+    "value": null
+  },
+  "raw_command": "My laptop on sleep."
+}
+2025-10-15 16:20:11,496 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Shut down my laptop."
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Shut down my laptop."
+}
+2025-10-21 01:07:28,899 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Do you have this?"
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Do you have this?"
+}
+2025-10-21 01:07:51,143 - CommandProcessor - INFO - Processed command: {
+  "classification": {
+    "category": "IN_APP_ACTION",
+    "confidence": 0.7361863008293116,
+    "subcategory": null,
+    "requires_screen_analysis": true,
+    "raw_command": "Analyse my screen."
+  },
+  "entities": {
+    "action": null,
+    "target": null,
+    "content": null,
+    "app_context": null
+  },
+  "raw_command": "Analyse my screen."
+}

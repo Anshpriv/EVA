@@ -1,0 +1,20 @@
+2025-10-14 21:05:07,323 - StepGenerator - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\step_model.pkl
+2025-10-14 21:05:26,612 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:05:35,680 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:05:44,784 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:05:53,882 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:06:02,999 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:06:12,072 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:06:21,154 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:06:30,242 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:06:39,777 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:06:49,935 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:11:55,868 - StepGenerator - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\step_model.pkl
+2025-10-14 21:15:41,634 - StepGenerator - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\step_model.pkl
+2025-10-14 21:19:56,114 - StepGenerator - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\step_model.pkl
+2025-10-14 21:20:41,339 - StepGenerator - INFO - Generated 4 steps for 'OPEN_APP'
+2025-10-14 21:21:49,314 - StepGenerator - INFO - Generated 4 steps for 'OPEN_APP'
+2025-10-14 21:22:39,211 - StepGenerator - INFO - Generated 1 steps for 'EXECUTE'
+2025-10-14 21:23:07,015 - StepGenerator - INFO - Generated 4 steps for 'OPEN_APP'
+2025-10-15 10:48:00,035 - StepGenerator - INFO - Model loaded from C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\models\model_weights\step_model.pkl
+2025-10-15 10:48:34,643 - StepGenerator - INFO - Generated 4 steps for 'OPEN_APP'

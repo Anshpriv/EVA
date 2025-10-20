@@ -1,0 +1,82 @@
+2025-10-14 21:05:08,814 - ExecutorBridge - ERROR - Failed to load C libraries: Could not find module 'C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-10-14 21:05:08,814 - ExecutorBridge - WARNING - Falling back to Python automation (PyAutoGUI)
+2025-10-14 21:05:08,847 - ExecutorBridge - INFO - PyAutoGUI fallback initialized
+2025-10-14 21:05:26,692 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:thank you'}
+2025-10-14 21:05:26,692 - ExecutorBridge - WARNING - Generic command: EXECUTE:thank you
+2025-10-14 21:05:35,757 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:you'}
+2025-10-14 21:05:35,757 - ExecutorBridge - WARNING - Generic command: EXECUTE:you
+2025-10-14 21:05:44,863 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:you'}
+2025-10-14 21:05:44,863 - ExecutorBridge - WARNING - Generic command: EXECUTE:you
+2025-10-14 21:05:53,960 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:you'}
+2025-10-14 21:05:53,960 - ExecutorBridge - WARNING - Generic command: EXECUTE:you
+2025-10-14 21:06:03,081 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:you'}
+2025-10-14 21:06:03,081 - ExecutorBridge - WARNING - Generic command: EXECUTE:you
+2025-10-14 21:06:12,155 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:you'}
+2025-10-14 21:06:12,155 - ExecutorBridge - WARNING - Generic command: EXECUTE:you
+2025-10-14 21:06:21,237 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:you'}
+2025-10-14 21:06:21,237 - ExecutorBridge - WARNING - Generic command: EXECUTE:you
+2025-10-14 21:06:30,322 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:you'}
+2025-10-14 21:06:30,322 - ExecutorBridge - WARNING - Generic command: EXECUTE:you
+2025-10-14 21:06:39,861 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:       '}
+2025-10-14 21:06:39,861 - ExecutorBridge - WARNING - Generic command: EXECUTE:       
+2025-10-14 21:06:50,026 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:place of iron what is that'}
+2025-10-14 21:06:50,026 - ExecutorBridge - WARNING - Generic command: EXECUTE:place of iron what is that
+2025-10-14 21:11:57,403 - ExecutorBridge - ERROR - Failed to load C libraries: Could not find module 'C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-10-14 21:11:57,403 - ExecutorBridge - WARNING - Falling back to Python automation (PyAutoGUI)
+2025-10-14 21:11:57,435 - ExecutorBridge - INFO - PyAutoGUI fallback initialized
+2025-10-14 21:15:42,962 - ExecutorBridge - ERROR - Failed to load C libraries: Could not find module 'C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-10-14 21:15:42,962 - ExecutorBridge - WARNING - Falling back to Python automation (PyAutoGUI)
+2025-10-14 21:15:42,996 - ExecutorBridge - INFO - PyAutoGUI fallback initialized
+2025-10-14 21:19:58,507 - ExecutorBridge - ERROR - Failed to load C libraries: Could not find module 'C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-10-14 21:19:58,507 - ExecutorBridge - WARNING - Falling back to Python automation (PyAutoGUI)
+2025-10-14 21:19:58,543 - ExecutorBridge - INFO - PyAutoGUI fallback initialized
+2025-10-14 21:20:46,199 - ExecutorBridge - INFO - Executing action: PRESS_KEY with params: {'key': 'win'}
+2025-10-14 21:20:46,308 - ExecutorBridge - INFO - PyAutoGUI pressed key: 'win'
+2025-10-14 21:20:53,259 - ExecutorBridge - INFO - Executing action: WAIT with params: {'duration': 0.5}
+2025-10-14 21:21:01,060 - ExecutorBridge - INFO - Executing action: TYPE_TEXT with params: {'text': 'whats up'}
+2025-10-14 21:21:01,645 - ExecutorBridge - INFO - PyAutoGUI typed: 'whats up'
+2025-10-14 21:21:08,639 - ExecutorBridge - INFO - Executing action: PRESS_KEY with params: {'key': 'enter'}
+2025-10-14 21:21:08,752 - ExecutorBridge - INFO - PyAutoGUI pressed key: 'enter'
+2025-10-14 21:21:58,389 - ExecutorBridge - INFO - Executing action: PRESS_KEY with params: {'key': 'win'}
+2025-10-14 21:21:58,504 - ExecutorBridge - INFO - PyAutoGUI pressed key: 'win'
+2025-10-14 21:22:05,332 - ExecutorBridge - INFO - Executing action: WAIT with params: {'duration': 0.5}
+2025-10-14 21:22:13,713 - ExecutorBridge - INFO - Executing action: TYPE_TEXT with params: {'text': 'whats up'}
+2025-10-14 21:22:14,318 - ExecutorBridge - INFO - PyAutoGUI typed: 'whats up'
+2025-10-14 21:22:20,836 - ExecutorBridge - INFO - Executing action: PRESS_KEY with params: {'key': 'enter'}
+2025-10-14 21:22:20,938 - ExecutorBridge - INFO - PyAutoGUI pressed key: 'enter'
+2025-10-14 21:22:48,481 - ExecutorBridge - INFO - Executing action: GENERIC with params: {'command': 'EXECUTE:thank you very much'}
+2025-10-14 21:22:48,481 - ExecutorBridge - WARNING - Generic command: EXECUTE:thank you very much
+2025-10-14 21:23:12,509 - ExecutorBridge - INFO - Executing action: PRESS_KEY with params: {'key': 'win'}
+2025-10-14 21:23:12,631 - ExecutorBridge - INFO - PyAutoGUI pressed key: 'win'
+2025-10-14 21:23:20,114 - ExecutorBridge - INFO - Executing action: WAIT with params: {'duration': 0.5}
+2025-10-14 21:23:27,812 - ExecutorBridge - INFO - Executing action: TYPE_TEXT with params: {'text': 'whats up'}
+2025-10-14 21:23:28,428 - ExecutorBridge - INFO - PyAutoGUI typed: 'whats up'
+2025-10-14 21:23:38,263 - ExecutorBridge - INFO - Executing action: PRESS_KEY with params: {'key': 'enter'}
+2025-10-14 21:23:38,369 - ExecutorBridge - INFO - PyAutoGUI pressed key: 'enter'
+2025-10-15 10:48:01,935 - ExecutorBridge - ERROR - Failed to load C libraries: Could not find module 'C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-10-15 10:48:01,935 - ExecutorBridge - WARNING - Falling back to Python automation (PyAutoGUI)
+2025-10-15 10:48:02,104 - ExecutorBridge - INFO - PyAutoGUI fallback initialized
+2025-10-15 10:48:42,776 - ExecutorBridge - INFO - Executing action: PRESS_KEY with params: {'key': 'win'}
+2025-10-15 10:48:42,892 - ExecutorBridge - INFO - PyAutoGUI pressed key: 'win'
+2025-10-15 10:48:50,920 - ExecutorBridge - INFO - Executing action: WAIT with params: {'duration': 0.5}
+2025-10-15 10:48:59,562 - ExecutorBridge - INFO - Executing action: TYPE_TEXT with params: {'text': 'youtube'}
+2025-10-15 10:49:00,117 - ExecutorBridge - INFO - PyAutoGUI typed: 'youtube'
+2025-10-15 10:49:06,946 - ExecutorBridge - INFO - Executing action: PRESS_KEY with params: {'key': 'enter'}
+2025-10-15 10:49:07,051 - ExecutorBridge - INFO - PyAutoGUI pressed key: 'enter'
+2025-10-15 11:48:24,251 - ExecutorBridge - ERROR - Failed to load C library: Could not find module 'C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll' (or one of its dependencies). Try using the full path with constructor syntax.
+2025-10-15 12:12:40,060 - ExecutorBridge - ERROR - Failed to load C library: function 'mouse_scroll' not found
+2025-10-15 12:21:44,977 - ExecutorBridge - INFO - C executor library loaded: C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll
+2025-10-15 12:23:07,799 - ExecutorBridge - INFO - C executor library loaded: C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll
+2025-10-15 12:26:20,346 - ExecutorBridge - INFO - C executor library loaded: C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll
+2025-10-15 12:28:08,376 - ExecutorBridge - INFO - C executor library loaded: C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll
+2025-10-15 12:29:02,576 - ExecutorBridge - INFO - C executor library loaded: C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll
+2025-10-15 12:29:28,238 - ExecutorBridge - INFO - Launching: youtube.
+2025-10-15 12:29:59,251 - ExecutorBridge - INFO - Launching: google chrome.
+2025-10-15 12:32:26,325 - ExecutorBridge - INFO - Launching: .  what's up?  .  what's up?
+2025-10-15 12:32:40,885 - ExecutorBridge - INFO - Launching: what's up.
+2025-10-15 12:33:20,853 - ExecutorBridge - INFO - Launching: the chat of your...
+2025-10-15 12:34:04,082 - ExecutorBridge - INFO - C executor library loaded: C:\Users\yasha\OneDrive\Desktop\EVA_JARVIS\execution\c_executors\executor.dll
+2025-10-15 16:12:30,496 - ExecutorBridge - INFO - C executor library loaded successfully
+2025-10-15 16:15:27,678 - ExecutorBridge - INFO - C executor library loaded successfully
+2025-10-15 16:17:07,475 - ExecutorBridge - INFO - Launching: spotify and place a fire
+2025-10-21 01:07:00,761 - ExecutorBridge - INFO - C executor library loaded successfully
