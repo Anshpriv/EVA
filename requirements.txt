@@ -1,0 +1,60 @@
+# Speech Recognition & Audio
+faster-whisper==1.0.3
+sounddevice==0.4.6
+pyaudio==0.2.14
+pvporcupine==3.0.2
+numpy==1.26.4
+
+# Text-to-Speech
+pyttsx3==2.90
+
+# Computer Vision & Screenshots
+pillow==10.4.0
+mss==9.0.2
+pyautogui==0.9.54
+
+# Google Gemini AI
+google-generativeai==0.8.2
+
+# Machine Learning (for CommandClassifier)
+scikit-learn==1.5.2
+joblib==1.4.2
+
+# System & Utilities
+python-dotenv==1.0.1
+colorama==0.4.6
+
+# Optional: For better window management
+pygetwindow==0.0.9
+
+# Added from OmniParser
+torch
+easyocr
+torchvision
+supervision==0.18.0
+openai==1.3.5
+transformers
+ultralytics==8.3.70
+azure-identity
+opencv-python
+opencv-python-headless
+gradio
+dill
+accelerate
+timm
+einops==0.8.0
+paddlepaddle
+paddleocr
+ruff==0.6.7
+pre-commit==3.8.0
+pytest==8.3.3
+pytest-asyncio==0.23.6
+streamlit>=1.38.0
+anthropic[bedrock,vertex]>=0.37.1
+jsonschema==4.22.0
+boto3>=1.28.57
+google-auth<3,>=2
+screeninfo
+uiautomation
+dashscope
+groq
