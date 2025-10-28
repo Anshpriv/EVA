@@ -64,26 +64,10 @@ class EVA:
         print(f"  EVA - Enhanced Virtual Assistant")
         print(f"{'='*60}{Style.RESET_ALL}\n")
     
-        while self.running:
-            try:
-             # Bypass wake word - Always listen
-                print(f"{Fore.YELLOW}Press Enter to speak, or Ctrl+C to exit{Style.RESET_ALL}")
-                input()  # Wait for user to press Enter
-            
-                print(f"{Fore.GREEN}✓ Listening...{Style.RESET_ALL}")
-                self.run_session()
-            
-                time.sleep(0.5)
+        
 
                 
-            except KeyboardInterrupt:
-                self.logger.info("EVA shutting down...")
-                self.tts.speak("Goodbye!")
-                self.running = False
-                break
-            except Exception as e:
-                self.logger.error(f"Main loop error: {e}", exc_info=True)
-                time.sleep(1)
+          
     
     def run_session(self):
         """Handle one conversation session"""
@@ -148,6 +132,3 @@ def main():
         import traceback
         traceback.print_exc()
 
-
-if __name__ == "__main__":
-    main()
